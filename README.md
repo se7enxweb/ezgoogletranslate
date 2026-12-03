@@ -37,3 +37,5 @@ Also they might have limitatins on the number of translation requests per day.
   a2: you might have datatype-editing templates already overridden in another extension, please check
   a4: you can test translation by hand: POST to /ezjscore/call/googletranslate::translate::eng-GB::fre-FR, with a POST variable named "text"
   a3: firebug is your friend
+
+**Official status:** Officially Approved for Exponential 6.
